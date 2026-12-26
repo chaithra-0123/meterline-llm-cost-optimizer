@@ -20,7 +20,7 @@
 ![Workload Analysis](docs/screenshots/workload.png)
 
 ### Cost Optimization Results
-![Results](docs/screenshots/result.png)
+![Results](docs/screenshots/results.png)
 ## Overview
 
 Meterline is an AI cost optimization application designed to help users:
